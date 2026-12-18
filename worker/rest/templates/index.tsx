@@ -142,9 +142,9 @@ export const PlanPage: FC<PlanPageProps> = ({ plan, customScript }) => {
                   閱讀當天讚美金句，將經文中的真理直接化為向神的讚美禱詞。
                 </SectionGuide>
                 {renderBlocks('praise', 'before_content')}
-                <div class="pb-2 pl-6 font-bold">
-                  <p>{plan.praise.content}</p>
-                  <p>{plan.praise.scope}</p>
+                <div class="pb-2 pl-6">
+                  <p class="font-bold">{plan.praise.content}</p>
+                  <p class="font-bold">{plan.praise.scope}</p>
                   <p>
                     主啊！從今天的經文中我看到祢是一位＿＿＿＿的神；今天我要因著祢的這個屬性來讚美祢！
                   </p>
@@ -251,7 +251,7 @@ export const PlanPage: FC<PlanPageProps> = ({ plan, customScript }) => {
                 <p class="ml-2 px-4 py-2">{preludePrayer}</p>
                 <div class="pb-2 pl-6">
                   {theLordPrayer.map((paragraph) => (
-                    <p>{paragraph}</p>
+                    <p class="font-bold">{paragraph}</p>
                   ))}
                 </div>
                 {renderBlocks('prayer', 'after_content')}
